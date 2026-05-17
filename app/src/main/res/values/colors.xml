@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="btn_start_green">#2E7D32</color>
+    <color name="btn_stop_red">#C62828</color>
+    <color name="btn_pause_yellow">#F9A825</color>
+    <color name="btn_text_dark">#000000</color>
+    <color name="btn_text_light">#FFFFFF</color>
+    <color name="title_purple">#B39DDB</color>
+</resources>

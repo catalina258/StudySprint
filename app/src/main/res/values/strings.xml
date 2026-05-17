@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">StudySprint</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_history">History</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_save">Save</string>
+    <string name="quote_loading">Tip: Loading...</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_minutes_hint">Sprint minutes (e.g., 25)</string>
+    <string name="history_title">History</string>
+    <string name="timer_default">25:00</string>
+    <string name="title_state">%1$s • %2$s • %3$s</string>
+    <string name="state_running">Running</string>
+    <string name="state_paused">Stopped/Paused</string>
+    <string name="toast_finished">Sprint finished: %1$s</string>
+    <string name="share_text">StudySprint: %1$s • %2$s remaining.</string>
+    <string name="share_chooser">Share via</string>
+    <string name="activity_state">%1$s • %2$s</string>
+    <string name="btn_reset">Reset</string>
+    <string name="reset_confirm">Are you sure you want to delete all sessions?</string>
+    <string name="reset_done">History cleared</string>
+</resources>
